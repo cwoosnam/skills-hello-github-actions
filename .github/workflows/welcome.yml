@@ -6,4 +6,4 @@ permissions:
    pull-requests: write
 jobs:  Welcome:
     name: Post welcome comment
-    run-on: ubuntu-latest
+    run-ons: ubuntu-latest
